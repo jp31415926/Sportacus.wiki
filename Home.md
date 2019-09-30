@@ -20,7 +20,7 @@ TODO
 - [Wiki Notes](Using-The-Wiki)
 - [Project Domain Notes](Project-Game-Team)
 - [API documentation](API-Docs)
-- [PHPUnit Notes](phpunit)
+- [Running PHPUnit tests](Running-PHPUnit-tests)
 - [Symfony Forms](Form)
 - [CSS and JS Notes](client/css-js)
 - [Framework](framework)
