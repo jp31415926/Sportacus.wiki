@@ -12,6 +12,7 @@ TODO
 
 ## How do I get started?
 
+[How to get started on Linux](Get-Started-Linux)
 [How to get started on Windows](Get-Started-Windows)
 
 ## References to other pages:
